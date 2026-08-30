@@ -1,70 +1,29 @@
-# Getting Started with Create React App
+# MatchBite
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+We spend more time deciding where to eat than actually eating. Group chats turn into a pile of screenshots, Maps tabs, and "idk you pick." MatchBite is our attempt to make that easier — swipe on restaurants, save the ones you like, and figure it out with friends in one place.
 
-## Available Scripts
+**Try the prototype:** [figma.site](https://gum-cream-89552792.figma.site)
 
-In the project directory, you can run:
+Name is still a work in progress.
 
-### `npm start`
+## How we got here
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+We started with a simple idea: swipe through restaurants the way people already swipe through everything else. Then we actually watched people decide where to eat.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+They bounced between Google Maps, ChatGPT, menus, and other swipe apps. Almost nobody read long descriptions. They wanted a good photo, a menu they could open in two taps, and a way to check how far something was. And they wanted to decide with people they already know — not get matched with strangers.
 
-### `npm test`
+That sent us through a lot of sketches and rough prototypes. We tested early screens, cleaned up the confusing bits, and kept pushing the things people reached for first: menus, maps, and a clear yes/no swipe. Once the flow felt solid, we built it out in Figma so it actually works like a product, not a slide deck.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## What you can do
 
-### `npm run build`
+- **Swipe** through restaurants — with a visible hint for left/right, and an undo if you fat-finger it
+- **Filter** by distance, price, diet, hours, and vibe (casual vs. sit-down)
+- **Open the menu** without leaving the card. Most people decide from a couple of photos anyway
+- **Jump to Maps** when you want to see where it actually is
+- **Save spots** and share them with a friends list — private groups only, no random matching
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+We had to pick our battles. Distance filters, menus, Maps links, and swipe undo made it in because they were useful and we could ship them. Polls, match thresholds, and calendar stuff are next. Bigger ideas like auto-swipe AI, reservations, and guest mode are further out.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## What's next
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+We want this in the hands of UW–Madison students as a real app, not just a prototype. The Figma version already feels like something you'd actually use. From here it's about building the working product.
